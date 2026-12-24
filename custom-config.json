@@ -1,0 +1,22 @@
+{
+    "theme":  "classic",
+    "defaultShape":  "tree",
+    "lighting":  {
+                     "photoCount":  3
+                 },
+    "photos":  [
+                   {
+                       "src":  "photos/photo-01.jpg",
+                       "title":  "photo1"
+                   },
+                   {
+                       "src":  "photos/photo-02.jpg",
+                       "title":  "photo2"
+                   },
+                   {
+                       "src":  "photos/photo-03.jpg",
+                       "title":  "photo3"
+                   }
+               ],
+    "configVersion":  "1798129322215"
+}
